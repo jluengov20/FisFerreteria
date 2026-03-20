@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!--METADATOS-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jennifer Luengo">
+    <!--TITULO DE LA PAGINA-->
+    <title>FIS - Ferretería Industrial del Sur</title>
+    <link rel="icon" type="image/png" href="./imagenes/favicon/icono.png" >
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://kit.fontawesome.com/0b0c8bc84d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!--WhatsApp Float-->
+    <a href="https://wa.me/+5492995010054?text=Hola,%20me%20interesa%20un%20producto%20de%20Ferretería%20Industrial%20del%20Sur" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!--HEADER-->
+    <header class="header">
+        <div class="container header__content">
+            <div class="logo">
+                <div class="logo__img">FIS</div>
+                <div class="logo__text">
+                    <h1>Ferreteria Industrial</h1>
+                    <span>del Sur</span>
+                </div>
+            </div>  
+                
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#inicio" class="nav__link nav__link--active"><i class="fas fa-home"></i> Inicio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#categorias" class="nav__link"><i class="fas fa-th-large"></i> Categorias</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#productos" class="nav__link"><i class="fas fa-tools"></i> Productos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contacto" class="nav__link"><i class="fas fa-envelope"></i> Contacto</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#login" class="nav__link link--button" id="login-btn"><i class="fas fa-user"></i> Iniciar Sesión</a>
+                    </li>
+                    
+                </ul>
+            </nav>
+
+            <div class="nav__icons">
+                <div class="cart__icon" id="cart__icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart__count">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--HERO SECTION-->
+    <section class="hero" id="inicio">
+        <div class="container hero__content">
+            <h2 class="hero__title">Tu Ferreteria Industrial de Confianza</h2>
+            <p class="hero__description">Herramientas profesionales, materiales de construcción y equipamiento industrial de la más alta calidad para tus proyectos.</p>
+            <a href="#productos" class="btn btn--primary">Ver Catálogo</a>
+
+        <!--BARRA DE BUSQUEDA-->
+            <div class="search__container">
+                <form class="search-form" action="#" method="GET" role="search">   
+                    <input type="search" class="search-input" placeholder="Buscar productos..." aria-label="Buscar productos" name="q" required>
+                    <button type="submit" class="search-btn" aria-label="Buscar">
+                        <i class="fas fa-search"></i>
+                        <span class="sr-only">Buscar</span>
+                    </button>
+                </form>
+            </div> 
+        </div>
+    </section>
+
+    <!--CATEGORIAS-->
+    <section class="section categories" id="categorias">
+        <div class="container">
+            <h2 class="section__title">Nuestras Categorías</h2>
+            <div class="categories__grid">
+                <div class="category-card">
+                    <div class="category-card__icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3 class="category-card__title">Herramientas Manuales</h3>
+                    <p class="category-card__description">Llaves, destornilladores y más</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-card__icon">
+                        <i class="fas fa-tools"></i>
+                    </div>  
+                    <h3 class="category-card__title">Herramientas Eléctricas</h3>
+                    <p class="category-card__description">Taladros, sierras y amoladoras</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>       
+                </div>
+                <div class="category-card">
+                    <div class="category-card__icon"> 
+                        <i class="fas fa-bolt"></i>
+                    </div>  
+                    <h3 class="category-card__title">Material Eléctrico</h3>
+                    <p class="category-card__description">Cables, enchufes, tableros y más</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-card__icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>  
+                    <h3 class="category-card__title">Seguridad Industrial</h3>
+                    <p class="category-card__description">Cascos, guantes, lentes y más</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-card__icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="category-card__title">Materiales de Construcción</h3>
+                    <p class="category-card__description">Cemento, arena, ladrillos y más</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-card__icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="category-card__title">Pinturas Industriales</h3>
+                    <p class="category-card__description">Esmaltes, Anticorrosivas, Aerosoles y más</p>
+                    <a href="#" class="btn btn--primary">Ver Productos</a>
+                </div>
+            </div>
+        </div>  
+    </section>
+    
+    <!--PRODUCTOS Destacados-->
+    <section class="section products" id="productos">
+        <div class="container">
+            <h2 class="section__title">Productos Destacados</h2>
+            <h3 class="section__subtitle">Las mejores ofertas y productos más vendidos</h3>
+            <div class="products__grid">
+                <!--PRODUCTO 1 TALADRO PERCUTOR-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/taladropercutor.png" alt="Taladro Percutor Profesional" width="280" height="200"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Herramientas Eléctricas</div>
+                        <h3 class="product-card__name">Taladro Percutor Profesional</h3>
+                        <p class="product-card__description">1200W con mandril 13mm</p>
+                        <div class="product-card__price">$55.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="1" data-name="Taladro Percutor Profesional" data-price="55990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>  
+                    </div>  
+                </div>
+                <!--PRODUCTO 2 - LLAVES-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/setdellaves.jpg" alt="Set de Llaves Combinadas" width="300" height="210"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Herramientas Manuales</div>
+                        <h3 class="product-card__name">Set de Llaves Combinadas</h3>
+                        <p class="product-card__description">12 piezas 8-19mm, acero cromo vanadio</p>
+                        <div class="product-card__price">$18.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="2" data-name="Set de Llaves Combinadas" data-price="18990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>  
+                    </div>  
+                </div>        
+                <!--PRODUCTO 3 - SEGURIDAD-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/kitdeseguridad.jpg" alt="Kit de Seguridad" width="300" height="200"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Seguridad Industrial</div>
+                        <h3 class="product-card__name">Kit de Seguridad</h3>
+                        <p class="product-card__description">Cascos, guantes y lentes de Seguridad</p>
+                        <div class="product-card__price">$15.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="3" data-name="Kit de Seguridad" data-price="15990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>  
+                    </div>  
+                </div>
+                <!--PODUCTO 4 - CABLE-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/rollocable2x2.5mm.jpg" alt="Cable Eléctrico 2x2.5mm" width="300" height="200"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Material Eléctrico</div>
+                        <h3 class="product-card__name">Cable Eléctrico 2x2.5mm</h3>
+                        <p class="product-card__description">Rollo de 100 metros, calidad industrial</p>
+                        <div class="product-card__price">$8.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="4" data-name="Cable Eléctrico 2x2.5mm" data-price="8990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>  
+                    </div>
+                </div>  
+                <!--PRODUCTO 5 - CEMENTO-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/cemento.png" alt="Cemento Super Pinguino x 25kg" width="300" height="200"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Materiales de Construcción</div>
+                        <h3 class="product-card__name">Cemento Weber Super Pinguino x 25kg</h3>
+                        <p class="product-card__description">Mortero a base de cemento blanco</p>
+                        <div class="product-card__price">$58.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="5" data-name="Cemento blanco weber super pinguino x 25kg" data-price="58990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>  
+                    </div>
+                </div>
+                <!-- PRODUCTOR 6 - PINTURA-->
+                <div class="product-card">
+                    <div class="product-card__image">
+                        <img src="./imagenes/productos/pintura.png" alt="Pintura de Poliuretano" width="300" height="200"/>
+                        <span class="product-card__tag">Destacado</span>
+                    </div>
+                    <div class="product-card__content">
+                        <div class="product-card__category">Pinturas</div>
+                        <h3 class="product-card__name">Pintura de Poliuretano Industrial</h3>
+                        <p class="product-card__description">Pintura de Poliuretano Industrial blanca mate. 20 litros</p>
+                        <div class="product-card__price">$318.990</div>
+                        <div class="product-card__actions">
+                            <button class="btn add-to-cart" data-id="6" data-name="Pintura de Poliuretano Industrial blanca mate. 20 litros" data-price="318990">
+                                <i class="fas fa-cart-plus"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </section>
+    
+    <!--MEDIOS DE PAGO-->
+    <section class="section payment-methods" id="medios-de-pago">
+        <div class="container">
+            <h2 class="section__title">Medios de Pago</h2>
+            <div class="payment__grid">
+                <div class="payment-card">
+                    <div class="payment-card__icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="payment-card__title">Tarjetas de Crédito/Débito</h3>
+                    <p class="payment-card__description">Aceptamos Visa, MasterCard y American Express</p>
+                </div>
+                <div class="payment-card">
+                    <div class="payment-card__icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="payment-card__title">Efectivo</h3>
+                    <p class="payment-card__description">Pago en efectivo en nuestra tienda física</p>    
+                </div>
+                <div class="payment-card">
+                    <div class="payment-card__icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="payment-card__title">Transferencia</h3>
+                    <p class="payment-card__description">Transferencias Bancarias Directas</p>
+                </div>
+                <div class="payment-card">
+                    <div class="payment-card__icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>  
+                    <h3 class="payment-card__title">Pago Móvil</h3>
+                    <p class="payment-card__description">Pago a través de aplicaciones móviles</p>
+                </div>
+            </div>  
+        </div>
+    </section>
+    
+    <!--FORMULARIO DE CONTACTO-->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <h2 class="section__title">Solicita tu cotización</h2>
+            <div class="contact__container">
+                <div class="contact-form">
+                    <form id="quote-form">
+                        <div class="form__group">
+                            <label for="name" class="form__label">Nombre Completo</label>
+                            <input type="text" id="name" class="form__control" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="email" class="form__label">Correo Electrónico</label>
+                            <input type="email" id="email" class="form__control" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="phone" class="form__label">Teléfono</label>
+                            <input type="tel" id="phone" class="form__control" required>
+                        </div>
+                        <div class="form__group">
+                            <label for="product" class="form__label">Producto de Interés</label>
+                            <select id="product" class="form__control" required>
+                                <option value="">Selecciona un producto</option>
+                                <option value="Taladro Percutor Profesional">Taladro Percutor Profesional</option>
+                                <option value="Set de Llaves Combinadas">Set de Llaves Combinadas</option>
+                                <option value="Kit de Seguridad">Kit de Seguridad</option>
+                                <option value="Cable Eléctrico 2x2.5mm">Cable Eléctrico 2x2.5mm</option>
+                                <option value="Otro">Otro producto</option> 
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="message" class="form__label">Mensaje Adicional</label>
+                            <textarea id="message" class="form__control" placeholder="Describe tu solicitud o consulta..." required></textarea> 
+                        </div>
+                        <button type="submit" class="btn btn--primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Solicitar Cotización
+                        </button>    
+                    </form>
+                </div>
+                
+                <div class="contact__info">
+                    <div class="info-item">
+                        <div class="info-item__icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-item__content">
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes a Viernes: 8:00 - 19:00<br> Sábado: 9:00 - 14:00</p>
+                        </div>
+                    </div>  
+                    <div class="info-item">
+                        <div class="info-item__icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-item__content">
+                            <h3>Teléfono</h3>
+                            <p>+54 9 299 5010054</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-item__icon">
+                            <i class="fas fa-envelope"></i> 
+                        </div>
+                        <div class="info-item__content">
+                            <h3>Email</h3>
+                            <p>contacto@ferreteriadelsur.com</p>
+                        </div>  
+                    </div>
+                    <div class="info-item">
+                        <div class="info-item__icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>      
+                        <div class="info-item__content">
+                            <h3>Dirección</h3>
+                            <p>Av. Industrial 1234, Neuquen, Argentina</p> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!--CARRITO DE COMPRAS-->
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart__header">
+            <h3>Tu Carrito de Compras</h3>
+            <button class="cart__close" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="cart__body">
+            <div class="cart__empty" id="cart-empty">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <div class="cart__items" id="cart-items"></div>  
+            <!--Los productos del carrito se agregarán aquí dinámicamente-->
+        </div>
+
+        <div class="cart__footer">
+            <div class="cart__summary">
+                <div class="cart__count">
+                    <span id="cart-count">0</span> productos
+                </div>
+                <div class="cart__total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0</span>
+                </div>  
+            </div>
+
+            <div class="cart__actions">
+                <button class="btn btn--primary" id="checkout-btn">
+                <i class="fas fa-shopping-basket"></i> Finalizar Compra
+                </button>
+                <button class="btn btn--secondary" id="clear-cart-btn">
+                <i class="fas fa-trash"></i> Vaciar Carrito
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!--LOGIN/REGISTRO MODAL-->
+    <div class="login-modal" id="login-modal">
+        <div class="modal-header">
+            <h3 id="modal-title">Iniciar Sesión</h3>
+            <button class="modal-close" id="close-login">&times;</button>
+        </div>
+        <div class="modal-body">
+            <!--FORMULARIO LOGIN-->
+            <form id="login-form" style="display: block;">
+                <div class="form__group">
+                    <label>Email</label>
+                    <input type="email" id="login-email" placeholder="correoelectronico@ejemplo.com" required class="form__control">
+                </div>
+                <div class="form__group">
+                    <label>Contraseña</label>
+                    <input type="password" id="login-password" placeholder="Tu contraseña" required class="form__control">
+                </div>
+                <button type="submit" class="btn btn--primary">Iniciar Sesión</button>
+                <p style="text-align: center; margin-top:15px;">¿No tienes cuenta? <a href="#" id="go-register">Registrate aquí</a>
+                </p>
+            </form>
+
+            <!--FORMULARIO REGISTRO-->
+            <form id="register-form" style="display: none;">
+                <div class="form__group">
+                    <label>Nombre completo</label>
+                    <input type="text" id="register-name" placeholder="Tu nombre" required class="form__control">
+                </div>
+                <div class="form__group">
+                    <label>Email</label>
+                    <input type="email" id="register-email" placeholder="correoelectronico@ejemplo.com" required class="form__control">
+                </div>
+                <div class="form__group">
+                    <label>Contraseña</label>
+                    <input type="password" id="register-password" placeholder="Minimo 6 caracteres" required class="form__control">
+                </div>
+                <div class="form__group">
+                    <label>Confirmar Contraseña</label>
+                    <input type="password" id="register-confirm" placeholder="Repite la contraseña" required class="form__control">
+                </div>
+                <button type="submit" class="btn btn--primary">Crear Cuenta</button>
+                <p style="text-align: center; margin-top: 15px;">¿Ya tienes tu cuenta?<a href="#" id="go-login">Iniciar Sesión</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!--INDICADOR DE USUARIO-->
+    <div id="user-indicator" class="user-indicator" style="display: none;">
+        <span id="user-name" class="user-indicator__name">Usuario</span>
+        <button id="logout-btn" class="user-indicator__logout">
+            <i class="fas fa-sign-out-alt"></i> Salir
+        </button>
+    </div>
+    
+    <!--PANEL DE ADMINISTRACIÓN-->
+    <div class="admin-panel" id="admin-panel">
+        <div class="admin-panel__overlay" id="admin-overlay"></div>
+        <div class="admin-panel__container">
+            <div class="admin-panel__header">
+                <div class="admin-panel__title">
+                    <i class="fas fa-user-cog admin-panel__title-icon"></i>
+                    <h2>Panel de Administración</h2>
+                </div>
+                <button class="admin-panel__close" id="admin-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="admin-panel__tabs">
+                <button class="admin-tab admin-tab--active" data-tab="dashboard">
+                    <i class="fas fa-tachometer-alt"></i> Dashboard
+                </button>
+                <button class="admin-tab" data-tab="productos">
+                    <i class="fas fa-boxes"></i> Productos
+                </button>
+                <button class="admin-tab" data-tab="ordenes">
+                    <i class="fas fa-clipboard-list"></i> Órdenes
+                </button>
+                <button class="admin-tab" data-tab="usuarios">
+                    <i class="fas fa-users"></i> Usuarios
+                </button>
+                <button class="admin-tab" data-tab="cotizaciones">
+                    <i class="fas fa-file-invoice-dollar"></i> Cotizaciones
+                </button>
+                <button class="admin-tab" data-tab="configuracion">
+                    <i class="fas fa-cog"></i> Configuración
+                </button>
+            </div>
+
+            <div class="admin-panel__content">
+                <!-- Dashboard Tab -->
+                <div id="dashboard-tab" class="admin-tab-content admin-tab-content--active">
+                    <div class="dashboard">
+                        <h3 class="dashboard__title">
+                            <i class="fas fa-chart-line dashboard__title-icon"></i>
+                            Resumen del Negocio
+                        </h3>
+                        
+                        <!-- Tarjetas de Resumen -->
+                        <div class="dashboard__cards">
+                            <div class="stat-card stat-card--orders">
+                                <div class="stat-card__icon">
+                                    <i class="fas fa-clipboard-check"></i>
+                                </div>
+                                <div class="stat-card__content">
+                                    <h4 class="stat-card__title">Órdenes del Día</h4>
+                                    <p class="stat-card__value" id="orders-today">0</p>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card stat-card--sales">
+                                <div class="stat-card__icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="stat-card__content">
+                                    <h4 class="stat-card__title">Ventas Totales</h4>
+                                    <p class="stat-card__value" id="total-sales">$0</p>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card stat-card--users">
+                                <div class="stat-card__icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="stat-card__content">
+                                    <h4 class="stat-card__title">Usuarios Registrados</h4>
+                                    <p class="stat-card__value" id="total-users">0</p>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card stat-card--products">
+                                <div class="stat-card__icon">
+                                    <i class="fas fa-box"></i>
+                                </div>
+                                <div class="stat-card__content">
+                                    <h4 class="stat-card__title">Productos en Inventario</h4>
+                                    <p class="stat-card__value" id="total-products">0</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sección de Productos (solo contador) -->
+                        <div class="dashboard__section">
+                            <h4 class="dashboard__section-title">
+                                <i class="fas fa-warehouse"></i>
+                                Inventario de Productos
+                            </h4>
+                            <div class="dashboard__products-summary">
+                                <p>Total de productos registrados: <strong id="total-products-count">0</strong></p>
+                                <button class="btn btn--primary btn--small" id="view-all-products-btn">
+                                    <i class="fas fa-eye"></i> Ver Todos
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Sección de Órdenes Recientes -->
+                        <div class="dashboard__section">
+                            <h4 class="dashboard__section-title">
+                                <i class="fas fa-history"></i>
+                                Órdenes Recientes
+                            </h4>
+                            <div class="recent-orders" id="recent-orders-container">
+                                <p class="recent-orders__empty">No hay órdenes recientes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Productos Tab -->
+                <div id="productos-tab" class="admin-tab-content">
+                    <div class="products-admin">
+                        <h3 class="admin-section-title">
+                            <i class="fas fa-boxes"></i>
+                            Gestión de Productos
+                        </h3>
+                        
+                        <div class="admin-actions">
+                            <button class="btn btn--primary" id="add-product-btn">
+                                <i class="fas fa-plus"></i> Agregar Producto
+                            </button>
+                        </div>
+                        
+                        <!-- Formulario de Producto (oculto por defecto) -->
+                        <div class="product-form-container" id="product-form-container" style="display: none;">
+                            <form id="product-form" class="admin-form">
+                                <h4 class="admin-form__title">Nuevo Producto</h4>
+                                
+                                <div class="admin-form__group">
+                                    <label for="product-name" class="admin-form__label">
+                                        <i class="fas fa-tag"></i> Nombre del Producto *
+                                    </label>
+                                    <input type="text" id="product-name" class="admin-form__input" required>
+                                </div>
+                                
+                                <div class="admin-form__row">
+                                    <div class="admin-form__group admin-form__group--half">
+                                        <label for="product-price" class="admin-form__label">
+                                            <i class="fas fa-dollar-sign"></i> Precio *
+                                        </label>
+                                        <input type="number" id="product-price" class="admin-form__input" min="0" step="0.01" required>
+                                    </div>
+                                    
+                                    <div class="admin-form__group admin-form__group--half">
+                                        <label for="product-stock" class="admin-form__label">
+                                            <i class="fas fa-boxes"></i> Stock
+                                        </label>
+                                        <input type="number" id="product-stock" class="admin-form__input" min="0" value="0">
+                                    </div>
+                                </div>
+                                
+                                <div class="admin-form__group">
+                                    <label for="product-category" class="admin-form__label">
+                                        <i class="fas fa-folder"></i> Categoría *
+                                    </label>
+                                    <select id="product-category" class="admin-form__select" required>
+                                        <option value="">Seleccionar categoría</option>
+                                        <option value="Herramientas Eléctricas">Herramientas Eléctricas</option>
+                                        <option value="Herramientas Manuales">Herramientas Manuales</option>
+                                        <option value="Material Eléctrico">Material Eléctrico</option>
+                                        <option value="Materiales de Construcción">Materiales de Construcción</option>
+                                        <option value="Pinturas">Pinturas</option>
+                                        <option value="Seguridad Industrial">Seguridad Industrial</option>
+                                        <option value="Fontanería">Fontanería</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="admin-form__group">
+                                    <label for="product-description" class="admin-form__label">
+                                        <i class="fas fa-align-left"></i> Descripción
+                                    </label>
+                                    <textarea id="product-description" class="admin-form__textarea" rows="3"></textarea>
+                                </div>
+                                
+                                <div class="admin-form__group">
+                                    <label for="product-image" class="admin-form__label">
+                                        <i class="fas fa-image"></i> URL de Imagen
+                                    </label>
+                                    <input type="text" id="product-image" class="admin-form__input" 
+                                        placeholder="https://ejemplo.com/imagen.jpg">
+                                </div>
+                                
+                                <div class="admin-form__actions">
+                                    <button type="submit" class="btn btn--primary">
+                                        <i class="fas fa-save"></i> Guardar Producto
+                                    </button>
+                                    <button type="button" class="btn btn--secondary" id="cancel-product-form">
+                                        <i class="fas fa-times"></i> Cancelar
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <!-- Grid de Productos -->
+                        <div class="products-grid" id="products-grid-admin">
+                            <!-- Productos se cargarán aquí dinámicamente -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Órdenes Tab -->
+                <div id="ordenes-tab" class="admin-tab-content">
+                    <div class="orders-admin">
+                        <h3 class="admin-section-title">
+                            <i class="fas fa-clipboard-list"></i>
+                            Historial de Órdenes
+                        </h3>
+                        
+                        <div class="admin-table-container">
+                            <table class="admin-table">
+                                <thead class="admin-table__head">
+                                    <tr>
+                                        <th>ID Orden</th>
+                                        <th>Cliente</th>
+                                        <th>Fecha</th>
+                                        <th>Total</th>
+                                        <th>Método Pago</th>
+                                        <th>Estado</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="admin-table__body" id="orders-table-body">
+                                    <!-- Órdenes se cargarán aquí -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Usuarios Tab -->
+                <div id="usuarios-tab" class="admin-tab-content">
+                    <div class="users-admin">
+                        <h3 class="admin-section-title">
+                            <i class="fas fa-users"></i>
+                            Gestión de Usuarios
+                        </h3>
+                        
+                        <div class="admin-table-container">
+                            <table class="admin-table">
+                                <thead class="admin-table__head">
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Nombre</th>
+                                        <th>Email</th>
+                                        <th>Fecha Registro</th>
+                                        <th>Tipo</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="admin-table__body" id="users-table-body">
+                                    <!-- Usuarios se cargarán aquí -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotizaciones Tab -->
+                <div id="cotizaciones-tab" class="admin-tab-content">
+                    <div class="quotations-admin">
+                        <h3 class="admin-section-title">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            Cotizaciones Recibidas
+                        </h3>
+                        
+                        <div class="quotations-list" id="quotations-list">
+                            <!-- Cotizaciones se cargarán aquí -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Configuración Tab -->
+                <div id="configuracion-tab" class="admin-tab-content">
+                    <div class="settings-admin">
+                        <h3 class="admin-section-title">
+                            <i class="fas fa-cog"></i>
+                            Configuración del Sistema
+                        </h3>
+                        
+                        <div class="settings-grid">
+                            <div class="settings-card">
+                                <h4 class="settings-card__title">
+                                    <i class="fas fa-database"></i>
+                                    Base de Datos
+                                </h4>
+                                <p class="settings-card__description">
+                                    Gestiona los datos almacenados en el sistema
+                                </p>
+                                <div class="settings-card__actions">
+                                    <button class="btn btn--secondary btn--small" id="export-data-btn">
+                                        <i class="fas fa-download"></i> Exportar Datos
+                                    </button>
+                                    <button class="btn btn--secondary btn--small" id="import-data-btn">
+                                        <i class="fas fa-upload"></i> Importar Datos
+                                    </button>
+                                    <button class="btn btn--danger btn--small" id="clear-data-btn">
+                                        <i class="fas fa-trash"></i> Limpiar Datos
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="settings-card">
+                                <h4 class="settings-card__title">
+                                    <i class="fas fa-info-circle"></i>
+                                    Información del Sistema
+                                </h4>
+                                <div class="settings-card__info">
+                                    <p><strong>Versión:</strong> FIS v1.0.0</p>
+                                    <p><strong>Modo:</strong> Local Storage</p>
+                                    <p><strong>Última actualización:</strong> <span id="last-update">Hoy</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--FOOTER-->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h2>Ferretería Industrial del Sur</h2>
+                    <p>Calidad y Confianza para tus Proyectos</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/56912345678" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>  
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#categorias">Categorías</a>
+                    <a href="#productos">Productos</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Información de Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Industrial 1234, Neuquen, Argentina</p>
+                    <p><i class="fas fa-phone"></i> +54 9 299 5010054</p>
+                    <p><i class="fas fa-envelope"></i> contacto@ferreteriadelsur.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horario de Atención</h3>    
+                    <p><i class="fas fa-clock"></i> Lunes a Viernes: 8:00 - 19:00</p>
+                    <p><i class="fas fa-clock"></i> Sábado: 9:00 - 14:00</p>
+                    <p><i class="fas fa-clock"></i> Domingo: Cerrado</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Ferretería Industrial del Sur. Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/productos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
